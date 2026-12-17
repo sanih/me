@@ -8,12 +8,20 @@
 window.SITE = {
   updated: "Dec 2026",
 
-  // Four photos in the hero mosaic.
+  // Hero carousel: one highlight photo per project (same order as `projects`). Add `src` when photos land in media/.
   hero: [
-    { src: "media/hotel-mesh/cover.jpg",                              caption: "Hotel floor mesh node",     part: "ESP32-S2" },
-    { src: "media/karen-smart-lock/smartdoor/pcb-v0.3-overview.jpg",  caption: "SmartDoor main board V0.3", part: "ESP32-S3 + LTE", pos: "40% 50%" },
-    { src: "media/digital-water-meter/main-board.jpg",                caption: "Water meter main board",    part: "STM32U083" },
-    { src: "media/karen-smart-lock/encoder/cover.jpg",                caption: "Hotel encoder v2.6 / v2.0", part: "RFID + USB hub" }
+    { src: "media/karen-smart-lock/knock-sensor/cover.jpg",                            caption: "Knok Knok knock-pattern sensor",   part: "ESP32-S2 + IMU" },
+    { src: "media/karen-smart-lock/smartdoor/pcb-v0.3-overview.jpg",                  caption: "SmartDoor main board V0.3",        part: "ESP32-S3 + LTE", pos: "40% 50%" },
+    { src: "media/karen-smart-lock/hotel-digital-lock/assembled-overview.jpg",       caption: "Hotel digital lock board",         part: "RFID · 4× AA" },
+    { src: "media/karen-smart-lock/encoder/cover.jpg",                                caption: "Hotel encoder v2.6 / v2.0",        part: "RFID + USB hub" },
+    { src: "media/karen-smart-lock/access-control-board/assembled-product.jpg",      caption: "Access Control board",             part: "RFID · touch panel" },
+    { src: "media/karen-smart-lock/secure-remote-receiver/remote-and-receiver.jpg",  caption: "Secure digital remote and receiver", part: "ESP32-S2 / ESP32-C2" },
+    { src: "media/hotel-mesh/cover.jpg",                                              caption: "Hotel floor mesh node",            part: "ESP32-S2" },
+    { src: "media/digital-water-meter/main-board.jpg",                              caption: "Digital ultrasonic water meter",   part: "STM32U083 + AS6031" },
+    // bldc-drive — add hero entry when board photos are in media/
+    { src: "media/shadow-tracker/pcb-top.jpg",                                      caption: "ShadowG GPS and cellular tracker", part: "ESP32-C2 + EC200" },
+    { src: "media/azsense-pneumatic/cover.jpg",                                     caption: "Pneumatic controller for microfluidics", part: "AVR · PID control" }
+    // skin-gard — add hero entry when board photos are in media/
   ],
 
   categories: [

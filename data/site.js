@@ -307,7 +307,10 @@ window.SITE = {
       ],
       tags: ["ESP32-C2", "Quectel EC200", "MQTT", "PostgreSQL", "Flask"],
       art: "EC200",
-      images: []
+      images: [
+        { src: "media/shadow-tracker/pcb-top.jpg", caption: "Shadow v0.0.2 assembled PCB — Quectel EC200U-EU LTE/GNSS, SIM, GNSS and GSM antenna ports" },
+        { src: "media/shadow-tracker/pcb-back.jpg", caption: "Bottom side — power key, reset, and module interconnect" }
+      ]
     },
     {
       id: "pneumatic-controller",
